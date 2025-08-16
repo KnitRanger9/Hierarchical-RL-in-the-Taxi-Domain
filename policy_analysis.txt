@@ -1,0 +1,32 @@
+SMDP Q-Learning Policy Analysis:
+State 0 (Taxi: (0,0), Pass: 0, Dest: 0): Option 0 (Move to R)
+State 1 (Taxi: (0,0), Pass: 0, Dest: 1): Option 0 (Move to R)
+State 2 (Taxi: (0,0), Pass: 0, Dest: 2): Option 0 (Move to R)
+State 3 (Taxi: (0,0), Pass: 0, Dest: 3): Option 0 (Move to R)
+State 4 (Taxi: (0,0), Pass: 1, Dest: 0): Option 0 (Move to R)
+State 5 (Taxi: (0,0), Pass: 1, Dest: 1): Option 0 (Move to R)
+State 6 (Taxi: (0,0), Pass: 1, Dest: 2): Option 0 (Move to R)
+State 7 (Taxi: (0,0), Pass: 1, Dest: 3): Option 0 (Move to R)
+State 8 (Taxi: (0,0), Pass: 2, Dest: 0): Option 0 (Move to R)
+State 9 (Taxi: (0,0), Pass: 2, Dest: 1): Option 0 (Move to R)
+
+Reasoning: SMDP learns to select options that maximize cumulative reward over multiple steps.
+
+Intra-option Q-Learning Policy Analysis:
+State 0 (Taxi: (0,0), Pass: 0, Dest: 0): Primitive 0
+State 1 (Taxi: (0,0), Pass: 0, Dest: 1): Option 0
+State 2 (Taxi: (0,0), Pass: 0, Dest: 2): Primitive 4
+State 3 (Taxi: (0,0), Pass: 0, Dest: 3): Option 0
+State 4 (Taxi: (0,0), Pass: 1, Dest: 0): Option 0
+State 5 (Taxi: (0,0), Pass: 1, Dest: 1): Primitive 0
+State 6 (Taxi: (0,0), Pass: 1, Dest: 2): Option 0
+State 7 (Taxi: (0,0), Pass: 1, Dest: 3): Option 0
+State 8 (Taxi: (0,0), Pass: 2, Dest: 0): Option 0
+State 9 (Taxi: (0,0), Pass: 2, Dest: 1): Option 0
+
+Reasoning: Intra-option updates Q-values at each step, allowing flexible switching.
+
+Comparison:
+SMDP Avg Reward (last 100): -168.00
+Intra-option Avg Reward (last 100): -156.62
+Intra-option often improves over SMDP due to more frequent updates.
